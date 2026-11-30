@@ -1,0 +1,412 @@
+{
+  "statistics": {
+    "detectionDate": "2026-11-30T22:21:06.699Z",
+    "formats": {
+      "javascript": {
+        "sources": {
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Frontend/src/services/pessoaMapper.js": {
+            "lines": 108,
+            "tokens": 1111,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Frontend/src/services/api.js": {
+            "lines": 15,
+            "tokens": 221,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Frontend/src/components/DadosPessoaisForm.js": {
+            "lines": 35,
+            "tokens": 386,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Frontend/src/components/Cadastro.js": {
+            "lines": 469,
+            "tokens": 2889,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Frontend/src/index.js": {
+            "lines": 6,
+            "tokens": 57,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Frontend/src/App.js": {
+            "lines": 79,
+            "tokens": 134,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 712,
+          "tokens": 4798,
+          "sources": 6,
+          "clones": 0,
+          "duplicatedLines": 0,
+          "duplicatedTokens": 0,
+          "percentage": 0,
+          "percentageTokens": 0,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      },
+      "typescript": {
+        "sources": {
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/utils/protocols.ts": {
+            "lines": 69,
+            "tokens": 442,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/utils/errorHandler.ts": {
+            "lines": 34,
+            "tokens": 322,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/services/phoneService.ts": {
+            "lines": 39,
+            "tokens": 344,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/services/peopleService.ts": {
+            "lines": 60,
+            "tokens": 528,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/services/addressService.ts": {
+            "lines": 50,
+            "tokens": 413,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/routes/phoneRoute.ts": {
+            "lines": 14,
+            "tokens": 113,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/routes/peopleRoute.ts": {
+            "lines": 14,
+            "tokens": 113,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/routes/index.ts": {
+            "lines": 12,
+            "tokens": 83,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/routes/addressRoute.ts": {
+            "lines": 14,
+            "tokens": 113,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/repositories/phoneRepository.ts": {
+            "lines": 46,
+            "tokens": 302,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/repositories/peopleRepository.ts": {
+            "lines": 132,
+            "tokens": 976,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/repositories/addressRepository.ts": {
+            "lines": 71,
+            "tokens": 481,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/errors/not-found-error.ts": {
+            "lines": 8,
+            "tokens": 50,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/errors/index.ts": {
+            "lines": 6,
+            "tokens": 52,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/errors/cannot-updating-without.ts": {
+            "lines": 15,
+            "tokens": 116,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/errors/cannot-updating-people.ts": {
+            "lines": 8,
+            "tokens": 50,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/errors/cannot-updating-address.ts": {
+            "lines": 8,
+            "tokens": 50,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/errors/cannot-creating-people.ts": {
+            "lines": 8,
+            "tokens": 50,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/errors/cannot-creating-address.ts": {
+            "lines": 8,
+            "tokens": 50,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/controllers/phoneController.ts": {
+            "lines": 36,
+            "tokens": 508,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/controllers/peopleController.ts": {
+            "lines": 36,
+            "tokens": 570,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/controllers/addressController.ts": {
+            "lines": 36,
+            "tokens": 576,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/config/database.ts": {
+            "lines": 6,
+            "tokens": 41,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/tmp/claude-0/-home-user-desenvolvimento-fullstack/964816e9-8777-5cbe-9232-f3fe9511338d/scratchpad/wt-main/Backend/src/app.ts": {
+            "lines": 21,
+            "tokens": 163,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 751,
+          "tokens": 6506,
+          "sources": 24,
+          "clones": 0,
+          "duplicatedLines": 0,
+          "duplicatedTokens": 0,
+          "percentage": 0,
+          "percentageTokens": 0,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      }
+    },
+    "total": {
+      "lines": 1463,
+      "tokens": 11304,
+      "sources": 30,
+      "clones": 0,
+      "duplicatedLines": 0,
+      "duplicatedTokens": 0,
+      "percentage": 0,
+      "percentageTokens": 0,
+      "newDuplicatedLines": 0,
+      "newClones": 0
+    }
+  },
+  "duplicates": []
+}
